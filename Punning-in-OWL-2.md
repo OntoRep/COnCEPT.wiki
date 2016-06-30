@@ -31,7 +31,7 @@ We can get the properties defined also in parent class hierarchy with query:
 ```
 SELECT ?subject ?object
 	WHERE { {?subject :complements ?object.} UNION 
-                              { ?subject rdfs:subClassOf ?parent. ?parent :complements ?object.} }
+                { ?subject rdfs:subClassOf ?parent. ?parent :complements ?object.} }
 ```
 As a result we now get :
 ```
