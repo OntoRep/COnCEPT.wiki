@@ -1,1 +1,3 @@
-Welcome to the COnCEPT wiki!
+COnDO ontology is free to use and extend based on Apache licence policy. The current version is just intial iteration of the concepts. You can either create your own product specific vocabulary extending or specializing COnDO terms, or you can suggest new concepts following the overall conceptual model that should be merged into original ontology. 
+
+Concepts in COnDO have been aligned with finnish upper vocabulary YSO when feasible. This is intended help to search information that is categorized using YSO and vocabularies extending it.  The alignment uses skos mapping relations (broadMatc, exactMatch, narrowMatc, relatedMatc) in order to express clearly the mapping. Similar alignments might be done to other vocabularies such as schema.org.
